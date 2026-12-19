@@ -20,12 +20,12 @@ The project owner has limited short-term and weekly AI usage. All AI assistants 
 - Confirm the repository, branch, relevant commit, current objective, and any active jobs or unresolved checks before making changes.
 - Use the handoff as an index, not as proof. Verify consequential claims against the linked code, receipts, data, or reports. If sources disagree, inspect the relevant material and explain the discrepancy.
 
-### 2. Proactively recommend a new chat at a useful boundary
+### 2. Continue here until there is both real progress and a reason to switch
 
-Recommend a new chat when a scientific review or milestone is complete, a new independent research task begins, or the conversation has become long enough that old history and repeated logs are no longer useful for the next step.
-
-- Prefer a natural checkpoint where the next task can start from a short handoff and a few exact references.
-- Keep the current chat if an unresolved investigation still depends on recent exchanges, caveats, or evidence that hasn't been recorded. Don't restart after every small step or split one connected investigation just to shorten the conversation.
+- Treat a continuation prompt as an instruction to resume the work in this chat, not as a request to prepare another handoff. After reading the required repository files, take the next authorized action here.
+- Before proactively recommending another chat, complete and verify a meaningful step in the current chat, such as a scientific check with a recorded finding, a task-specific implementation with validation, or a decision grounded in newly verified evidence. Reading the handoff, restating the plan, summarizing earlier work, or writing a continuation prompt does not count as progress. Never invent work, weaken validation, or bypass approvals to satisfy this rule.
+- After that progress, recommend a new chat only if there is a separate reason to switch: a completed milestone with a genuinely distinct next task, or conversation history that is now burdensome and no longer needed for the next step. A new review number, a long conversation by itself, or the end of a reply is not a reason to switch. Keep a connected investigation in the same chat.
+- If blocked, explain the specific blocker and the next required input or approval in the current chat. Do not send the owner to a new chat to deal with the same blocker. If the owner explicitly requests a switch, honor it and preserve the current state without claiming progress that did not occur.
 
 ### 3. Preserve the work before handing it off
 
@@ -49,10 +49,10 @@ Before recommending a new chat:
 - Match the depth of work to the stakes. Use lightweight checks for routine status and formatting; use deeper reasoning and independent checks when a physics interpretation, numerical change, novel result, or hard-to-reverse decision warrants them.
 - Use cheap pilots or analytical screening before expensive runs when appropriate. Label those results as preliminary; they do not replace full validation. If resources are insufficient for a necessary check, state what remains unverified instead of presenting it as complete.
 
-### 6. Announce a clean restart without waiting for the owner to ask
+### 6. Recommend a clean restart only when it is ready
 
-- When a restart is beneficial and the handoff is ready, explicitly tell the owner why this is a good boundary and provide the continuation prompt.
-- Do not automatically create a new chat or abandon work that is still in progress. Do not recommend a restart solely because the conversation is long if the next step still needs that history.
+- Apply the progress and boundary requirements in section 2 and complete the handoff in section 3 before proactively recommending a restart. Explain what was completed in this chat and why the next task no longer needs it, then provide one short continuation prompt.
+- Do not automatically create a new chat, ask the owner to copy the same handoff again, or repeat a restart recommendation as a routine end-of-reply action. If the owner chooses to stay, continue here unless they say otherwise.
 
 ### 7. Make only verified claims about AI usage
 
